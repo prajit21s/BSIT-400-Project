@@ -1,0 +1,6 @@
+Model,MAE,RMSE,R2
+Persistence Baseline,0.6852,1.028,0.9611
+Speed Only,0.8634,1.16,0.9505
+Speed + Differentiation,0.7309,1.0449,0.9599
+Speed + Integration,1.41,1.6028,0.9055
+All Features,1.0587,1.3303,0.9349

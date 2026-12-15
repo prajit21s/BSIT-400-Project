@@ -1,0 +1,17 @@
+Approach,Feature Set,Feature,Importance
+Direct,Speed Only,Speed,1.0
+Direct,Speed + Differentiation,Speed,0.994477041021448
+Direct,Speed + Differentiation,dv_dt,0.005522958978552045
+Direct,Speed + Integration,Speed,0.994710744778959
+Direct,Speed + Integration,cum_int_speed_dt,0.0052892552210409465
+Direct,All Features,Speed,0.9921952196119046
+Direct,All Features,dv_dt,0.004243999863505968
+Direct,All Features,cum_int_speed_dt,0.0035607805245893714
+Speed Change,Speed Only,Speed,1.0
+Speed Change,Speed + Differentiation,Speed,0.41330205869961023
+Speed Change,Speed + Differentiation,dv_dt,0.5866979413003898
+Speed Change,Speed + Integration,Speed,0.4103280627348358
+Speed Change,Speed + Integration,cum_int_speed_dt,0.5896719372651642
+Speed Change,All Features,Speed,0.25801539620069525
+Speed Change,All Features,dv_dt,0.4439425893230747
+Speed Change,All Features,cum_int_speed_dt,0.29804201447623

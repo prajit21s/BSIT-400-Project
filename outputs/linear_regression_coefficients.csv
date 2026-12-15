@@ -1,0 +1,25 @@
+Approach,Feature Set,Feature,Coefficient
+Direct,Speed Only,Speed,0.993180643682272
+Direct,Speed Only,Intercept,0.03731617591093084
+Direct,Speed + Differentiation,Speed,0.9917367364128723
+Direct,Speed + Differentiation,dv_dt,0.28481970316026545
+Direct,Speed + Differentiation,Intercept,0.055571567533188926
+Direct,Speed + Integration,Speed,0.992650942493989
+Direct,Speed + Integration,cum_int_speed_dt,-2.7248432567484525e-05
+Direct,Speed + Integration,Intercept,0.12215524266256672
+Direct,All Features,Speed,0.9912817871045178
+Direct,All Features,dv_dt,0.2823837694715148
+Direct,All Features,cum_int_speed_dt,-2.4038361640738263e-05
+Direct,All Features,Intercept,0.13025982208882603
+Speed Change,Speed Only,Speed,-0.006819356317727908
+Speed Change,Speed Only,Intercept,0.03731617591093044
+Speed Change,Speed + Differentiation,Speed,-0.008263263587127772
+Speed Change,Speed + Differentiation,dv_dt,0.28481970316026556
+Speed Change,Speed + Differentiation,Intercept,0.05557156753318929
+Speed Change,Speed + Integration,Speed,-0.007349057506011041
+Speed Change,Speed + Integration,cum_int_speed_dt,-2.7248432567484504e-05
+Speed Change,Speed + Integration,Intercept,0.12215524266256685
+Speed Change,All Features,Speed,-0.008718212895482962
+Speed Change,All Features,dv_dt,0.28238376947151467
+Speed Change,All Features,cum_int_speed_dt,-2.4038361640793774e-05
+Speed Change,All Features,Intercept,0.13025982208899445

@@ -1,0 +1,18 @@
+Rank,Algorithm,Approach,Features,MAE,RMSE,R2,MAE_Improvement_Percent
+1,Linear Regression,Speed Change,Speed + Differentiation,0.6813,1.0608,0.9586,0.5692
+2,Linear Regression,Direct,Speed + Differentiation,0.6813,1.0608,0.9586,0.5692
+3,Persistence Baseline,Direct,Speed Only,0.6852,1.028,0.9611,0.0
+4,Linear Regression,Speed Change,Speed Only,0.692,1.0256,0.9613,-0.9924
+5,Linear Regression,Direct,Speed Only,0.692,1.0256,0.9613,-0.9924
+6,Linear Regression,Direct,All Features,0.7001,1.0672,0.9581,-2.1745
+7,Linear Regression,Speed Change,All Features,0.7001,1.0672,0.9581,-2.1745
+8,Linear Regression,Speed Change,Speed + Integration,0.7179,1.0353,0.9606,-4.7723
+9,Linear Regression,Direct,Speed + Integration,0.7179,1.0353,0.9606,-4.7723
+10,Random Forest,Speed Change,Speed + Differentiation,0.7309,1.0449,0.9599,-6.6696
+11,Random Forest,Direct,Speed + Differentiation,0.7765,1.0974,0.9557,-13.3246
+12,Random Forest,Direct,All Features,0.8032,1.1095,0.9547,-17.2212
+13,Random Forest,Speed Change,Speed Only,0.8634,1.16,0.9505,-26.007
+14,Random Forest,Direct,Speed Only,0.8678,1.1576,0.9507,-26.6492
+15,Random Forest,Direct,Speed + Integration,0.8735,1.1595,0.9506,-27.481
+16,Random Forest,Speed Change,All Features,1.0587,1.3303,0.9349,-54.5096
+17,Random Forest,Speed Change,Speed + Integration,1.41,1.6028,0.9055,-105.7793

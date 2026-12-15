@@ -1,0 +1,9 @@
+Algorithm,Approach,Features,MAE,RMSE,R2
+Linear Regression,Direct,Speed Only,0.692,1.0256,0.9613
+Linear Regression,Direct,Speed + Differentiation,0.6813,1.0608,0.9586
+Linear Regression,Direct,Speed + Integration,0.7179,1.0353,0.9606
+Linear Regression,Direct,All Features,0.7001,1.0672,0.9581
+Linear Regression,Speed Change,Speed Only,0.692,1.0256,0.9613
+Linear Regression,Speed Change,Speed + Differentiation,0.6813,1.0608,0.9586
+Linear Regression,Speed Change,Speed + Integration,0.7179,1.0353,0.9606
+Linear Regression,Speed Change,All Features,0.7001,1.0672,0.9581
